@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home -->
+  <url>
+    <loc>https://alkhaleejducthood.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alkhaleejducthood.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alkhaleejducthood.com/ar" />
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://alkhaleejducthood.com/ar</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://alkhaleejducthood.com/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://alkhaleejducthood.com/ar" />
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Core Service Pages (EN & AR) -->
+  <url><loc>https://alkhaleejducthood.com/services/commercial-kitchen-exhaust-hood</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/commercial-kitchen-exhaust-hood</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/services/restaurant-chimney-rooftop-ducting</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/restaurant-chimney-rooftop-ducting</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/services/central-ac-hvac-ducting</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/central-ac-hvac-ducting</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/services/residential-kitchen-hood-exhaust</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/residential-kitchen-hood-exhaust</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/services/stainless-steel-kitchen-fabrication</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/stainless-steel-kitchen-fabrication</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/services/maintenance-sealing-upgrades</loc><priority>0.9</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/services/maintenance-sealing-upgrades</loc><priority>0.9</priority></url>
+
+  <!-- Local SEO Service Area Pages (15 Areas, EN & AR) -->
+  <url><loc>https://alkhaleejducthood.com/areas/buraydah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/buraydah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/aljazirah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/aljazirah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-rehab</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-rehab</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/qurtubah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/qurtubah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-iskan</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-iskan</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-rayyan</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-rayyan</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-safra</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-safra</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-nahdah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-nahdah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-rabi</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-rabi</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-muntazah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-muntazah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-basatin</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-basatin</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-bukayriyah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-bukayriyah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/unaizah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/unaizah</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/ar-rass</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/ar-rass</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/areas/al-badayea</loc><priority>0.8</priority></url>
+  <url><loc>https://alkhaleejducthood.com/ar/areas/al-badayea</loc><priority>0.8</priority></url>
+</urlset>
